@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>XYZ Construction</title>
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;n=f.fbq=function(){
+n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', 'YOUR_PIXEL_ID');   // 👈 replace
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+</noscript>
+  
+
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2999T7XTYT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  
+  gtag('js', new Date());
+  gtag('config', 'G-2999T7XTYT',{
+  debug_mode: true
+});
+</script>
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="lead-form-wrapper">
+    <div class="lead-card">
+      <h2>Request a Free Call Back</h2>
+      <p class="subtext">We’ll contact you shortly to understand your requirement</p>
+
+      <form id="lead-form" action="/thankyou.html" method="POST">
+        
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Your mobile number" required />
+
+        <button type="submit" class="primary-btn">
+          Request Call Back
+        </button>
+
+        <p class="trust-text">🔒 Your number is safe. No spam.</p>
+
+      </form>
+
+      <div class="divider">or</div>
+      <p class="divider">or contact us directly</p>
+
+<div class="alt-actions">
+  <a href="tel:+918453708792" class="alt-btn call">
+    📞 Call
+  </a>
+  <a href="https://wa.me/918453708792" target="_blank" class="alt-btn whatsapp">
+    💬 WhatsApp
+  </a>
+</div>
+  </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

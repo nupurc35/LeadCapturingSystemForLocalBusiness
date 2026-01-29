@@ -1,0 +1,1 @@
+Edit data/business.json for each new client and deploy.

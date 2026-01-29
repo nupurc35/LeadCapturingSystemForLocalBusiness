@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thank You</title>
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;n=f.fbq=function(){
+n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', 'YOUR_PIXEL_ID');   // 👈 replace
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+</noscript>
+
+  <!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2999T7XTYT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2999T7XTYT',{
+  debug_mode: true
+});
+</script>
+<script>
+   if (
+    typeof gtag === 'function' &&
+    !sessionStorage.getItem('lead_confirmed_once')
+  ) {
+    gtag('event', 'lead_confirmed', {
+      event_category: 'lead',
+      lead_type: 'form'
+    });
+
+    sessionStorage.setItem('lead_confirmed_once', 'true');
+  }
+
+if (typeof fbq === 'function') {
+  fbq('track', 'CompleteRegistration');
+}
+</script>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank You</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="lead-form-wrapper">
+    <div class="lead-card">
+
+      <h2>✅ Thank you!</h2>
+      <p class="subtext">
+        Your request has been received. Our team will contact you shortly.
+      </p>
+
+      <div class="divider">Need help sooner?</div>
+
+      <div class="alt-actions">
+        <a href="tel:+918453708792" class="alt-btn call">
+          📞 Call Now
+        </a>
+        <a href="https://wa.me/918453708792" target="_blank" class="alt-btn whatsapp">
+          💬 WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "leadcapturing-system",
+  "version": "1.0.0",
+  "description": "Edit data/business.json for each new client and deploy.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "serve": "^14.2.5"
+  }
+}
